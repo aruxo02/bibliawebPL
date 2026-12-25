@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dane do sklepów — Pismo Święte</title>
+    <meta name="robots" content="noindex" />
+    <link rel="icon" href="../img/icono-32.png" type="image/png" />
+    <link rel="stylesheet" href="../css/estilo.css" />
+    <style>
+      .campo { margin: 18px 0; }
+      .campo label { font-weight: 600; }
+      .cuenta { float: right; color: var(--muted); font-size: .9rem; }
+      .fila-copiar { display: flex; gap: 8px; margin-top: 6px; align-items: flex-start; }
+      .fila-copiar input, .fila-copiar textarea { flex: 1; min-width: 0; font: inherit; font-size: .97rem; color: var(--text);
+        background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; }
+      .fila-copiar textarea { resize: vertical; line-height: 1.5; }
+      .copiar { min-height: 44px; padding: 0 16px; border-radius: 12px; border: 0; background: var(--accent);
+        color: var(--on-accent); font: inherit; font-weight: 600; cursor: pointer; flex: 0 0 auto; }
+      .descargas { columns: 2 260px; padding-left: 1.2em; }
+      .nota { color: var(--muted); font-size: .95rem; }
+      .tabla th[scope=row] { width: 42%; font-weight: 600; background: var(--surface-alt); }
+      code, .tabla td { overflow-wrap: anywhere; }
+      .aviso { border-left: 4px solid var(--accent); background: var(--surface); padding: 12px 16px; border-radius: 0 12px 12px 0; }
+      #copiado { position: fixed; left: 50%; bottom: 20px; transform: translateX(-50%); background: var(--text); color: var(--bg);
+        padding: 10px 18px; border-radius: 999px; opacity: 0; transition: opacity .2s; pointer-events: none; }
+      #copiado.visible { opacity: 1; }
+    </style>
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Przejdź do treści</a>
+    <header class="cabecera">
+      <div class="contenedor">
+        <a class="marca" href="../"><img src="../img/icono-192.png" alt="" width="36" height="36" />Pismo Święte</a>
+        <nav class="menu" aria-label="Menu główne">
+          <a href="../">Start</a><a href="../pomoc.html">Pomoc</a><a href="../privacy.html">Prywatność</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido" class="pagina">
+      <div class="contenedor texto">
+        <h1>Dane do sklepów</h1>
+        <p>Wszystko, o co pytają Google Play Console i App Store Connect, gotowe do skopiowania. Każdy tekst mieści się w limicie znaków sklepu. Język główny: polski.</p>
+        <nav aria-label="Na tej stronie"><ul>
+          <li><a href="#linki">Linki i dane</a></li>
+          <li><a href="#google">Google Play</a></li>
+          <li><a href="#apple">App Store</a></li>
+          <li><a href="#subskrypcje">Subskrypcje wspierające</a></li>
+          <li><a href="#przed">Przed wysłaniem</a></li>
+        </ul></nav>
+
+        <h2 id="linki">Linki i dane</h2>
+        <div class="campo">
+          <label for="url-privacy">Polityka prywatności</label>
+          <div class="fila-copiar"><input id="url-privacy" type="text" readonly value="https://aruxo02.github.io/bibliawebPL/privacy.html"><button type="button" class="copiar" data-para="url-privacy">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="url-help">Pomoc techniczna</label>
+          <div class="fila-copiar"><input id="url-help" type="text" readonly value="https://aruxo02.github.io/bibliawebPL/pomoc.html"><button type="button" class="copiar" data-para="url-help">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="url-web">Strona internetowa (marketing)</label>
+          <div class="fila-copiar"><input id="url-web" type="text" readonly value="https://aruxo02.github.io/bibliawebPL/"><button type="button" class="copiar" data-para="url-web">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="email">E-mail kontaktowy</label>
+          <div class="fila-copiar"><input id="email" type="text" readonly value="moilopote@gmail.com"><button type="button" class="copiar" data-para="email">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="name">Nazwa aplikacji (w obu sklepach)</label><span class="cuenta">12 / 30</span>
+          <div class="fila-copiar"><input id="name" type="text" readonly value="Pismo Święte"><button type="button" class="copiar" data-para="name">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="dev">Deweloper</label>
+          <div class="fila-copiar"><input id="dev" type="text" readonly value="López Otero"><button type="button" class="copiar" data-para="dev">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="pkg">Nazwa pakietu (Android) i identyfikator (iOS)</label>
+          <div class="fila-copiar"><input id="pkg" type="text" readonly value="com.lopezotero.bibliajerozolimska"><button type="button" class="copiar" data-para="pkg">Kopiuj</button></div>
+        </div>
+
+        <h2 id="google">Google Play</h2>
+        <h3>Główna strona aplikacji w sklepie</h3>
+        <div class="campo">
+          <label for="gp-short">Krótki opis</label><span class="cuenta">73 / 80</span>
+          <div class="fila-copiar"><input id="gp-short" type="text" readonly value="Biblia z miejscami paralelnymi, Liturgia Godzin i czytania na każdy dzień"><button type="button" class="copiar" data-para="gp-short">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="gp-full">Pełny opis</label><span class="cuenta">3063 / 4000</span>
+          <div class="fila-copiar"><textarea id="gp-full" readonly rows="14">Pismo Święte łączy w jednej aplikacji Biblię, modlitwę Kościoła i czytania na każdy dzień. Stworzone z myślą o Drodze Neokatechumenalnej i dla każdego, kto chce czytać, modlić się i studiować Słowo. Po polsku, z polskim kalendarzem liturgicznym.
+
+BIBLIA
+• 73 księgi w przekładzie ks. Jakuba Wujka (wydanie z 1923 roku; księgi deuterokanoniczne z wydania z 1911 roku).
+• Miejsca paralelne przy wersetach.
+• Tekst ciągły albo jeden werset w wierszu, czcionką i w rozmiarze, które ci odpowiadają.
+• Kolorowe zaznaczenia, notatki i własne miejsca paralelne.
+• Wyszukiwanie w całym tekście, także bez polskich znaków.
+• Wstępy do ksiąg, mapy, chronologia, dynastie, kalendarz i miary.
+• Ta sama scena w dwóch Ewangeliach obok siebie.
+• Postacie biblijne, Ojcowie Kościoła (Catena aurea), słownik biblijny i spis treści Katechizmu z linkiem do serwisu Opoka.
+
+LITURGIA
+• Liturgia Godzin: Godzina Czytań, Jutrznia, modlitwa w ciągu dnia, Nieszpory i Kompleta z psalmami, pieśniami i czytaniami z Biblii aplikacji oraz linkiem do tekstu urzędowego na brewiarz.pl.
+• Czytania mszalne na każdy dzień i lekcjonarz, w tekście Biblii aplikacji.
+• Godzina Czytań, Jutrznia i Ewangelia w jednej modlitwie, z czasem ciszy.
+• Kalendarz i rok liturgiczny, kalendarz świętych z ponad 5000 świętych i błogosławionych oraz święci patroni.
+• Kiedy to czytamy na Mszy? Wpisz odnośnik.
+
+DROGA NEOKATECHUMENALNA
+• Przygotuj temat na liturgię Słowa, z podziałem czytań i przypomnieniem w przeddzień.
+• Skrutacja Słowa z zapisem; przygotowanie specjalne z notatkami głosowymi.
+• Śpiewnik „Zmartwychwstał Pan” z akordami i automatycznym przewijaniem (pieśni dostępne po polsku); Przygotuj Eucharystię.
+• Odpowiedzialny: lista wspólnoty i grupy.
+• Dziennik duchowy.
+
+MODLITWA
+• Różaniec święty krok po kroku.
+• Modlitwy, Droga Krzyżowa, nowenny, Anioł Pański / Królowo Nieba i rachunek sumienia.
+• Modlitwa za zmarłych, z przypomnieniem w rocznicę.
+• Pamiętaj o imieninach bliskich.
+• Lectio divina i komentarz do Ewangelii dnia.
+• Świadectwa: jak Bóg działał w życiu innych, opowiedziane anonimowo i sprawdzane przed publikacją.
+
+A TAKŻE
+• Słuchaj Biblii i liturgii czytanych na głos.
+• Widżet z wersetem dnia (Android).
+• Plany czytania, losowy fragment Ewangelii i quiz „Kto jest kim?”.
+• Wiadomości z Watykanu i z Drogi Neokatechumenalnej.
+• Osiem stylów, tryb ciemny i tryb minimalistyczny.
+• Sugestie: prześlij twórcy aplikacji pomysł albo zgłoś błąd.
+
+DLA WSZYSTKICH
+• Przygotowana dla TalkBack i VoiceOver: Biblia werset po wersecie, z czynnościami do zaznaczania, miejsc paralelnych i słuchania.
+• Wysoki kontrast, duża czcionka i możliwość wyłączenia animacji.
+
+TWOJE
+• Darmowa, bez reklam, bez rejestracji i bez śledzenia. Zaznaczenia i notatki zostają w telefonie. Na serwer trafia, bez twojego imienia, tylko to, co wysyłasz w „Świadectwach” i „Sugestiach”.
+• Dobrowolna subskrypcja miesięczna na rozwój aplikacji: usuwa tylko zachętę do udostępnienia.
+• Biblia, liturgia i modlitwy działają offline; wiadomości, Świadectwa, Sugestie, linki i tekst Katechizmu wymagają internetu.</textarea><button type="button" class="copiar" data-para="gp-full">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="gp-news">Informacje o wersji</label><span class="cuenta">293 / 500</span>
+          <div class="fila-copiar"><textarea id="gp-news" readonly rows="8">Pierwsza wersja Pisma Świętego:
+• Biblia Wujka z miejscami paralelnymi.
+• Liturgia Godzin, czytania dnia i lekcjonarz z linkami do brewiarz.pl.
+• Polski kalendarz liturgiczny.
+• Różaniec, modlitwy, kalendarz świętych i śpiewnik.
+• Świadectwa i Sugestie.
+• Dla TalkBack i VoiceOver, bez reklam.</textarea><button type="button" class="copiar" data-para="gp-news">Kopiuj</button></div>
+        </div>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="Google Play: kategoria i obrazy"><table class="tabla"><tbody><tr><th scope="row">Typ / kategoria</th><td>Aplikacja · Książki i materiały referencyjne</td></tr><tr><th scope="row">Ikona</th><td><a href="google-play/icono-512.png" download>PNG</a> (512 × 512)</td></tr><tr><th scope="row">Grafika promocyjna</th><td><a href="google-play/grafico-destacado-1024x500.png" download>PNG</a> (1024 × 500)</td></tr></tbody></table></div>
+        <h3>Zrzuty ekranu na telefon (1080 × 1920)</h3>
+        <p class="nota">W tej kolejności: pierwszy widać najczęściej. Google Play przyjmuje od 2 do 8: pomiń ostatni. Region Polska, niedziela 17 stycznia 2027 (II niedziela zwykła).</p>
+<ul class="descargas"><li><a href="google-play/capturas/01-inicio.png" download>Start: dzień liturgiczny i werset dnia</a> (PNG 01)</li><li><a href="google-play/capturas/02-biblia.png" download>Czytnik Biblii (Jana 1)</a> (PNG 02)</li><li><a href="google-play/capturas/03-versiculo.png" download>Werset z miejscami paralelnymi</a> (PNG 03)</li><li><a href="google-play/capturas/04-laudes.png" download>Jutrznia</a> (PNG 04)</li><li><a href="google-play/capturas/05-lecturas.png" download>Czytania dnia</a> (PNG 05)</li><li><a href="google-play/capturas/06-rosario.png" download>Różaniec święty</a> (PNG 06)</li><li><a href="google-play/capturas/07-comparar.png" download>Porównaj Ewangelie</a> (PNG 07)</li><li><a href="google-play/capturas/08-mapa.png" download>Mapy</a> (PNG 08)</li><li><a href="google-play/capturas/09-utilidades.png" download>Wszystkie funkcje</a> (PNG 09)</li></ul>
+
+        <h3>Treści aplikacji</h3>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="Google Play: treści aplikacji"><table class="tabla"><tbody><tr><th scope="row">Polityka prywatności</th><td>Adres podany wyżej.</td></tr><tr><th scope="row">Reklamy</th><td>Nie, aplikacja nie zawiera reklam.</td></tr><tr><th scope="row">Dostęp do aplikacji</th><td>Wszystkie funkcje są dostępne bez ograniczeń (bez logowania).</td></tr><tr><th scope="row">Ocena treści</th><td>Kategoria „Materiały referencyjne, wiadomości lub edukacja”. „Nie” przy przemocy, seksualności, języku, używkach, hazardzie i udostępnianiu lokalizacji. „Czy użytkownicy mogą wchodzić w interakcje lub wymieniać treści?”: <strong>Tak</strong> (świadectwa widoczne dla innych; bez czatu). „Czy można kupować towary cyfrowe?”: <strong>Tak</strong> (subskrypcje wspierające to zakupy w aplikacji przez system płatności Google Play).</td></tr><tr><th scope="row">Grupa docelowa</th><td>Od 13 lat (13–15, 16–17 i 18+). Uwzględnienie dzieci poniżej 13 lat uruchamia zasady dla rodzin z dodatkowymi wymaganiami.</td></tr><tr><th scope="row">Czy to aplikacja informacyjna?</th><td>Nie: ma dział wiadomości, ale nie jest to jej główna funkcja.</td></tr><tr><th scope="row">Aplikacja rządowa, finansowa lub zdrowotna</th><td>Nie / żadna.</td></tr><tr><th scope="row">Uprawnienia specjalne</th><td>Bez lokalizacji, SMS-ów, rejestru połączeń i dostępu do wszystkich plików. Dokładne alarmy: <code>SCHEDULE_EXACT_ALARM</code>, przyznawane przez użytkownika (nie <code>USE_EXACT_ALARM</code>). Mikrofon to zwykłe uprawnienie, o które aplikacja prosi przy nagrywaniu w „Przygotowaniu specjalnym”. Usługę na pierwszym planie (dzwonek ciszy) opisano <a href="#usluga">niżej</a>.</td></tr></tbody></table></div>
+        <h3>Bezpieczeństwo danych</h3>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="Google Play: bezpieczeństwo danych"><table class="tabla"><tbody><tr><th scope="row">Czy aplikacja zbiera lub udostępnia dane użytkowników?</th><td><strong>Tak</strong>, zbiera dane i niczego nie udostępnia (Cloudflare przetwarza je tylko na zlecenie).</td></tr><tr><th scope="row">Czy dane są szyfrowane podczas przesyłania?</th><td>Tak (HTTPS).</td></tr><tr><th scope="row">Tworzenie konta</th><td>Aplikacja nie pozwala założyć konta (identyfikator urządzenia nie jest kontem).</td></tr><tr><th scope="row">Czy można poprosić o usunięcie danych?</th><td>Tak: „Moje świadectwa” › „Usuń”, „Moje sugestie” › „Usuń” oraz przez e-mail. Jako adres URL: polityka prywatności.</td></tr><tr><th scope="row">Aktywność w aplikacjach › Inne treści użytkownika</th><td>Tekst każdego świadectwa, tekst i kategoria każdej sugestii, uzasadnienie zgłoszenia. Zbierane, nieudostępniane; nie efemerycznie; opcjonalne. Cel: działanie aplikacji.</td></tr><tr><th scope="row">Aktywność w aplikacjach › Interakcje z aplikacją</th><td>„Pomogło mi” i zgłoszenia. Zbierane, nieudostępniane; nie efemerycznie; opcjonalne. Cel: działanie aplikacji.</td></tr><tr><th scope="row">Identyfikatory urządzenia lub inne</th><td>Losowy identyfikator urządzenia. Zbierany, nieudostępniany; nie efemerycznie; opcjonalny. Cel: działanie aplikacji; zapobieganie oszustwom, bezpieczeństwo i zgodność z przepisami.</td></tr><tr><th scope="row">Informacje o aplikacji i wydajność › Diagnostyka</th><td>Wersja aplikacji, system z wersją i model telefonu przy sugestiach. Zbierane, nieudostępniane; nie efemerycznie; opcjonalne (pole można odznaczyć). Cel: analityka.</td></tr></tbody></table></div>
+        <p class="nota">Pozostałych typów danych nie zaznaczaj.</p>
+        <h3 id="usluga">Usługa na pierwszym planie: dzwonek ciszy</h3>
+        <p>W Treściach aplikacji › Uprawnienia do usług na pierwszym planie. Typ: <strong>Specjalne zastosowanie</strong> (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>). Teksty wpisuje się po angielsku.</p>
+        <div class="campo">
+          <label for="gp-fgs-desc">Opis zastosowania</label>
+          <div class="fila-copiar"><textarea lang="en" id="gp-fgs-desc" readonly rows="6">Prayer silence timer. During the Liturgy of the Hours (Office of Readings + Lauds + Gospel) and Lectio Divina the user chooses a silence of 5, 10, 15 or 30 minutes; a bell rings at the end. When the user hasn&#x27;t granted &quot;Alarms &amp; reminders&quot;, a foreground service runs only during that silence, with an ongoing notification that shows the time left and a Stop button, and stops itself when the bell rings. With the permission, an alarm clock is used instead and no service runs.</textarea><button type="button" class="copiar" data-para="gp-fgs-desc">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="gp-fgs-impact">Co się stanie przy opóźnieniu lub przerwaniu</label>
+          <div class="fila-copiar"><textarea lang="en" id="gp-fgs-impact" readonly rows="3">The bell would ring late or not at all with the screen off (Doze defers inexact alarms by many minutes), so the user, praying with the screen off, wouldn&#x27;t know the silence has ended.</textarea><button type="button" class="copiar" data-para="gp-fgs-impact">Kopiuj</button></div>
+        </div>
+        <p class="nota"><strong>Brakuje filmu:</strong> Google Play wymaga filmu (niepublicznego w YouTube) z tą aplikacją: na Androidzie 14 bez „Alarmów i przypomnień” rozpocząć ciszę w „Godzina Czytań + Jutrznia + Ewangelia”, pokazać stałe powiadomienie z pozostałym czasem i przyciskiem zatrzymania oraz dzwonek na końcu. Trzeba go nagrać w polskiej aplikacji.</p>
+
+        <h2 id="apple">App Store</h2>
+        <h3>Informacje o aplikacji</h3>
+        <div class="campo">
+          <label for="as-subtitle">Podtytuł</label><span class="cuenta">26 / 30</span>
+          <div class="fila-copiar"><input id="as-subtitle" type="text" readonly value="Liturgia Godzin i czytania"><button type="button" class="copiar" data-para="as-subtitle">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="as-promo">Tekst promocyjny</label><span class="cuenta">141 / 170</span>
+          <div class="fila-copiar"><textarea id="as-promo" readonly rows="3">Czytaj Biblię z miejscami paralelnymi, módl się psalmami Liturgii Godzin i przygotuj liturgię Słowa. Po polsku, bez reklam i bez rejestracji.</textarea><button type="button" class="copiar" data-para="as-promo">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="as-desc">Opis</label><span class="cuenta">3195 / 4000</span>
+          <div class="fila-copiar"><textarea id="as-desc" readonly rows="14">Pismo Święte łączy w jednej aplikacji Biblię, modlitwę Kościoła i czytania na każdy dzień. Stworzone z myślą o Drodze Neokatechumenalnej i dla każdego, kto chce czytać, modlić się i studiować Słowo. Po polsku, z polskim kalendarzem liturgicznym.
+
+BIBLIA
+• 73 księgi w przekładzie ks. Jakuba Wujka (wydanie z 1923 roku; księgi deuterokanoniczne z wydania z 1911 roku).
+• Miejsca paralelne przy wersetach.
+• Tekst ciągły albo jeden werset w wierszu, czcionką i w rozmiarze, które ci odpowiadają.
+• Kolorowe zaznaczenia, notatki i własne miejsca paralelne.
+• Wyszukiwanie w całym tekście, także bez polskich znaków.
+• Wstępy do ksiąg, mapy, chronologia, dynastie, kalendarz i miary.
+• Ta sama scena w dwóch Ewangeliach obok siebie.
+• Postacie biblijne, Ojcowie Kościoła (Catena aurea), słownik biblijny i spis treści Katechizmu z linkiem do serwisu Opoka.
+
+LITURGIA
+• Liturgia Godzin: Godzina Czytań, Jutrznia, modlitwa w ciągu dnia, Nieszpory i Kompleta z psalmami, pieśniami i czytaniami z Biblii aplikacji oraz linkiem do tekstu urzędowego na brewiarz.pl.
+• Czytania mszalne na każdy dzień i lekcjonarz, w tekście Biblii aplikacji.
+• Godzina Czytań, Jutrznia i Ewangelia w jednej modlitwie, z czasem ciszy.
+• Kalendarz i rok liturgiczny, kalendarz świętych z ponad 5000 świętych i błogosławionych oraz święci patroni.
+• Kiedy to czytamy na Mszy? Wpisz odnośnik.
+
+DROGA NEOKATECHUMENALNA
+• Przygotuj temat na liturgię Słowa, z podziałem czytań i przypomnieniem w przeddzień.
+• Skrutacja Słowa z zapisem; przygotowanie specjalne z notatkami głosowymi.
+• Śpiewnik „Zmartwychwstał Pan” z akordami i automatycznym przewijaniem (pieśni dostępne po polsku); Przygotuj Eucharystię.
+• Odpowiedzialny: lista wspólnoty i grupy.
+• Dziennik duchowy.
+
+MODLITWA
+• Różaniec święty krok po kroku.
+• Modlitwy, Droga Krzyżowa, nowenny, Anioł Pański / Królowo Nieba i rachunek sumienia.
+• Modlitwa za zmarłych, z przypomnieniem w rocznicę.
+• Pamiętaj o imieninach bliskich.
+• Lectio divina i komentarz do Ewangelii dnia.
+• Świadectwa: jak Bóg działał w życiu innych, opowiedziane anonimowo i sprawdzane przed publikacją.
+
+A TAKŻE
+• Słuchaj Biblii i liturgii czytanych na głos.
+• Plany czytania, losowy fragment Ewangelii i quiz „Kto jest kim?”.
+• Wiadomości z Watykanu i z Drogi Neokatechumenalnej.
+• Osiem stylów, tryb ciemny i tryb minimalistyczny.
+• Sugestie: prześlij twórcy aplikacji pomysł albo zgłoś błąd.
+
+DLA WSZYSTKICH
+• Przygotowana dla TalkBack i VoiceOver: Biblia werset po wersecie, z czynnościami do zaznaczania, miejsc paralelnych i słuchania.
+• Wysoki kontrast, duża czcionka i możliwość wyłączenia animacji.
+
+TWOJE
+• Darmowa, bez reklam, bez rejestracji i bez śledzenia. Zaznaczenia i notatki zostają w telefonie. Na serwer trafia, bez twojego imienia, tylko to, co wysyłasz w „Świadectwach” i „Sugestiach”.
+• Dobrowolna subskrypcja miesięczna na rozwój aplikacji: usuwa tylko zachętę do udostępnienia.
+• Biblia, liturgia i modlitwy działają offline; wiadomości, Świadectwa, Sugestie, linki i tekst Katechizmu wymagają internetu.
+
+Warunki użytkowania (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
+Polityka prywatności: https://aruxo02.github.io/bibliawebPL/privacy.html</textarea><button type="button" class="copiar" data-para="as-desc">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="as-keys">Słowa kluczowe (oddzielone przecinkami, bez spacji)</label><span class="cuenta">97 / 100</span>
+          <div class="fila-copiar"><input id="as-keys" type="text" readonly value="biblia,wujka,katolicka,brewiarz,jutrznia,nieszpory,ewangelia,różaniec,modlitwa,psalmy,msza,święci"><button type="button" class="copiar" data-para="as-keys">Kopiuj</button></div>
+        </div>
+        <p class="nota">Bez słów, które są już w nazwie i podtytule.</p>
+        <div class="campo">
+          <label for="as-news">Nowości w tej wersji</label><span class="cuenta">293 / 4000</span>
+          <div class="fila-copiar"><textarea id="as-news" readonly rows="8">Pierwsza wersja Pisma Świętego:
+• Biblia Wujka z miejscami paralelnymi.
+• Liturgia Godzin, czytania dnia i lekcjonarz z linkami do brewiarz.pl.
+• Polski kalendarz liturgiczny.
+• Różaniec, modlitwy, kalendarz świętych i śpiewnik.
+• Świadectwa i Sugestie.
+• Dla TalkBack i VoiceOver, bez reklam.</textarea><button type="button" class="copiar" data-para="as-news">Kopiuj</button></div>
+        </div>
+        <p class="nota">App Store Connect pyta o nie dopiero od pierwszej aktualizacji.</p>
+        <div class="campo">
+          <label for="as-copyright">Prawa autorskie</label>
+          <div class="fila-copiar"><input id="as-copyright" type="text" readonly value="2026 López Otero"><button type="button" class="copiar" data-para="as-copyright">Kopiuj</button></div>
+        </div>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="App Store: kategorie i ankiety"><table class="tabla"><tbody><tr><th scope="row">Kategoria główna</th><td>Materiały źródłowe (Reference)</td></tr><tr><th scope="row">Kategoria dodatkowa</th><td>Książki (Books)</td></tr><tr><th scope="row">Ograniczenie wiekowe</th><td>Na pytania o treści odpowiadaj „Brak” / „Nie”. Treści tworzone przez użytkowników: <strong>Tak</strong> (świadectwa, sprawdzane przed publikacją, ze zgłaszaniem i blokadą). Wiadomości i czat: Nie. Reklamy: Nie. Nieograniczony dostęp do sieci: Nie (przeglądarka w aplikacji otwiera tylko określone linki). Subskrypcje pojawią się same jako zakupy w aplikacji.</td></tr><tr><th scope="row">Prawa do treści</th><td>Tak, zawiera treści osób trzecich. Przygotuj dokumentację (teksty z domeny publicznej, śpiewnik), gdyby weryfikacja o nią poprosiła.</td></tr><tr><th scope="row">Szyfrowanie (eksport)</th><td>Tylko systemowy HTTPS: zwolnione. Aplikacja już to deklaruje (<code>ITSAppUsesNonExemptEncryption = NO</code>).</td></tr><tr><th scope="row">Dostęp dla weryfikacji</th><td>Konto demonstracyjne niepotrzebne: nie ma logowania.</td></tr></tbody></table></div>
+        <h3>Prywatność aplikacji (etykiety prywatności)</h3>
+        <p class="nota">„Czy ty lub twoi partnerzy zbieracie dane z tej aplikacji?”: <strong>Tak</strong>. Na stronie aplikacji: „Dane niepowiązane z tobą: treści użytkownika, identyfikatory, dane o użyciu, diagnostyka”.</p>
+        <div class="envoltura-tabla" tabindex="0" role="region" aria-label="App Store: prywatność aplikacji"><table class="tabla"><tbody><tr><th scope="row">Treści użytkownika › Inne treści użytkownika</th><td>Tekst świadectw i uzasadnienie zgłoszenia.</td></tr><tr><th scope="row">Treści użytkownika › Obsługa klienta</th><td>Tekst i kategoria sugestii.</td></tr><tr><th scope="row">Identyfikatory › Identyfikator urządzenia</th><td>Losowy identyfikator urządzenia.</td></tr><tr><th scope="row">Dane o użyciu › Interakcje z produktem</th><td>„Pomogło mi” i zgłoszenia.</td></tr><tr><th scope="row">Diagnostyka › Inne dane diagnostyczne</th><td>Wersja aplikacji, system z wersją i model telefonu, jeśli pole jest zaznaczone.</td></tr><tr><th scope="row">Dla wszystkich pięciu</th><td>Cel: tylko funkcjonalność aplikacji. Niepowiązane z tożsamością. Bez śledzenia.</td></tr></tbody></table></div>
+        <div class="campo">
+          <label for="as-review">Uwagi dla weryfikacji (po angielsku)</label><span class="cuenta">1016 / 4000</span>
+          <div class="fila-copiar"><textarea lang="en" id="as-review" readonly rows="7">Catholic Bible in Polish (Jakub Wujek translation, public domain), psalms and readings for the Liturgy of the Hours, and Mass readings; they ship inside the app and work offline. The official liturgical texts are not included: the app links to brewiarz.pl. No sign-in or demo account is needed. There is no user-generated content and no data collection. The Catechism opens on katechizm.opoka.org.pl. Contact: moilopote@gmail.com The app has two online features: &quot;Świadectwa&quot; (Narzędzia &gt; Inne), where users share a faith testimony anonymously and others can mark that it helped, and &quot;Sugestie&quot; (also in Settings), a private message to the developer. No accounts. Every testimony is reviewed before publication; server-side filter for links, e-mails, phone numbers and addresses; report button with reason; automatic hiding after three reports; the developer can remove content and block the author device. Users can delete their own entries in &quot;Moje świadectwa&quot; and &quot;Moje sugestie&quot;. Contact: see the privacy policy.</textarea><button type="button" class="copiar" data-para="as-review">Kopiuj</button></div>
+        </div>
+        <h3>Zrzuty ekranu dla iPhone 6,9″ (1290 × 2796)</h3>
+        <p class="nota">Apple zmniejsza je dla mniejszych iPhone’ów. Do 10; tu jest ich 9.</p>
+<ul class="descargas"><li><a href="app-store/iphone-6.9/01-inicio.png" download>Start: dzień liturgiczny i werset dnia</a> (PNG 01)</li><li><a href="app-store/iphone-6.9/02-biblia.png" download>Czytnik Biblii (Jana 1)</a> (PNG 02)</li><li><a href="app-store/iphone-6.9/03-versiculo.png" download>Werset z miejscami paralelnymi</a> (PNG 03)</li><li><a href="app-store/iphone-6.9/04-laudes.png" download>Jutrznia</a> (PNG 04)</li><li><a href="app-store/iphone-6.9/05-lecturas.png" download>Czytania dnia</a> (PNG 05)</li><li><a href="app-store/iphone-6.9/06-rosario.png" download>Różaniec święty</a> (PNG 06)</li><li><a href="app-store/iphone-6.9/07-comparar.png" download>Porównaj Ewangelie</a> (PNG 07)</li><li><a href="app-store/iphone-6.9/08-mapa.png" download>Mapy</a> (PNG 08)</li><li><a href="app-store/iphone-6.9/09-utilidades.png" download>Wszystkie funkcje</a> (PNG 09)</li></ul>
+        <h3>Zrzuty ekranu dla iPada 13″ (2064 × 2752)</h3>
+        <p class="nota">Obowiązkowe, ponieważ aplikacja działa na iPadzie.</p>
+<ul class="descargas"><li><a href="app-store/ipad-13/01-inicio.png" download>Start: dzień liturgiczny i werset dnia</a> (PNG 01)</li><li><a href="app-store/ipad-13/02-biblia.png" download>Czytnik Biblii (Jana 1)</a> (PNG 02)</li><li><a href="app-store/ipad-13/03-versiculo.png" download>Werset z miejscami paralelnymi</a> (PNG 03)</li><li><a href="app-store/ipad-13/04-laudes.png" download>Jutrznia</a> (PNG 04)</li><li><a href="app-store/ipad-13/05-lecturas.png" download>Czytania dnia</a> (PNG 05)</li><li><a href="app-store/ipad-13/06-rosario.png" download>Różaniec święty</a> (PNG 06)</li><li><a href="app-store/ipad-13/07-comparar.png" download>Porównaj Ewangelie</a> (PNG 07)</li><li><a href="app-store/ipad-13/08-mapa.png" download>Mapy</a> (PNG 08)</li><li><a href="app-store/ipad-13/09-utilidades.png" download>Wszystkie funkcje</a> (PNG 09)</li></ul>
+
+        <h2 id="subskrypcje">Subskrypcje wspierające</h2>
+        <p>Aplikacja ma trzy subskrypcje miesięczne w <em>Ustawienia › Wesprzyj rozwój aplikacji</em>. W każdym sklepie trzeba je utworzyć z <strong>dokładnie tymi identyfikatorami</strong>.</p>
+        <h3>1. Wsparcie podstawowe</h3>
+        <div class="campo">
+          <label for="sku-1">Identyfikator produktu (taki sam w obu sklepach)</label>
+          <div class="fila-copiar"><input id="sku-1" type="text" readonly value="wsparcie_miesieczne_1"><button type="button" class="copiar" data-para="sku-1">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="name-1">Nazwa wyświetlana</label><span class="cuenta">19 / 30</span>
+          <div class="fila-copiar"><input id="name-1" type="text" readonly value="Wsparcie podstawowe"><button type="button" class="copiar" data-para="name-1">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="desc-1">Opis</label><span class="cuenta">30 / 45</span>
+          <div class="fila-copiar"><input id="desc-1" type="text" readonly value="Małe wsparcie, które się liczy"><button type="button" class="copiar" data-para="desc-1">Kopiuj</button></div>
+        </div>
+        <p class="nota">Cena: 1,00 € miesięcznie (lub równowartość w złotych) w Google Play · próg cenowy najbliższy 1 € w App Store.</p>
+        <h3>2. Wsparcie miesięczne</h3>
+        <div class="campo">
+          <label for="sku-2">Identyfikator produktu (taki sam w obu sklepach)</label>
+          <div class="fila-copiar"><input id="sku-2" type="text" readonly value="wsparcie_miesieczne_2"><button type="button" class="copiar" data-para="sku-2">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="name-2">Nazwa wyświetlana</label><span class="cuenta">19 / 30</span>
+          <div class="fila-copiar"><input id="name-2" type="text" readonly value="Wsparcie miesięczne"><button type="button" class="copiar" data-para="name-2">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="desc-2">Opis</label><span class="cuenta">21 / 45</span>
+          <div class="fila-copiar"><input id="desc-2" type="text" readonly value="Aby dalej ją ulepszać"><button type="button" class="copiar" data-para="desc-2">Kopiuj</button></div>
+        </div>
+        <p class="nota">Cena: 2,00 € miesięcznie (lub równowartość w złotych) w Google Play · próg cenowy najbliższy 2 € w App Store.</p>
+        <h3>3. Hojne wsparcie</h3>
+        <div class="campo">
+          <label for="sku-3">Identyfikator produktu (taki sam w obu sklepach)</label>
+          <div class="fila-copiar"><input id="sku-3" type="text" readonly value="wsparcie_miesieczne_3"><button type="button" class="copiar" data-para="sku-3">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="name-3">Nazwa wyświetlana</label><span class="cuenta">14 / 30</span>
+          <div class="fila-copiar"><input id="name-3" type="text" readonly value="Hojne wsparcie"><button type="button" class="copiar" data-para="name-3">Kopiuj</button></div>
+        </div>
+        <div class="campo">
+          <label for="desc-3">Opis</label><span class="cuenta">35 / 45</span>
+          <div class="fila-copiar"><input id="desc-3" type="text" readonly value="Aby dotarła do większej liczby osób"><button type="button" class="copiar" data-para="desc-3">Kopiuj</button></div>
+        </div>
+        <p class="nota">Cena: 3,00 € miesięcznie (lub równowartość w złotych) w Google Play · próg cenowy najbliższy 3 € w App Store.</p>
+        <h3>Google Play Console</h3>
+        <ol>
+          <li>Skonfiguruj <strong>profil płatności</strong>, jeśli go jeszcze nie ma.</li>
+          <li>Najpierw prześlij wersję aplikacji do kanału testowego (pierwszy plik .aab ręcznie): wcześniej Google nie pozwala tworzyć produktów.</li>
+          <li>Zarabiaj › Produkty › <strong>Subskrypcje</strong> › Utwórz subskrypcję, po jednej dla każdego identyfikatora.</li>
+          <li>W każdej dodaj <strong>abonament podstawowy</strong>: automatyczne odnawianie, okres miesięczny, cena, i włącz go. Bez ofert i okresów próbnych.</li>
+          <li>Aby testować bez płacenia: Ustawienia › Testowanie licencji › dodaj swój adres Google.</li>
+        </ol>
+        <h3>App Store Connect</h3>
+        <ol>
+          <li>Podpisz umowę na <strong>płatne aplikacje</strong> z danymi bankowymi i podatkowymi.</li>
+          <li>Twoja aplikacja › Zarabianie › <strong>Subskrypcje</strong> › utwórz grupę <strong>Wsparcie</strong>.</li>
+          <li>W grupie utwórz trzy subskrypcje z identyfikatorami podanymi wyżej: okres <strong>1 miesiąc</strong>, cena i polska wersja nazwy i opisu.</li>
+          <li>Ustaw poziom za 3 € na samej górze, aby zmiana kwoty działała poprawnie.</li>
+          <li>Każda subskrypcja wymaga zrzutu ekranu zakupu do weryfikacji: zrób go na iPhonie.</li>
+          <li>Za pierwszym razem subskrypcje są sprawdzane razem z wersją aplikacji.</li>
+        </ol>
+        <div class="aviso"><p><strong>Uwaga w sprawie Apple:</strong> wytyczna 3.1.2 wymaga, by subskrypcja coś dawała. Te usuwają z ekranu Start zachętę do udostępnienia aplikacji: wyjaśnij to w uwadze i dołącz zrzut ekranu z zachętą oraz ekranu wsparcia. Jeśli mimo to zostaną odrzucone, alternatywą są „napiwki”, czyli trzy zakupy jednorazowe; wymagałoby to zmiany w aplikacji.</p></div>
+        <div class="campo">
+          <label for="sub-note">Uwaga dla weryfikacji Apple (subskrypcje, po angielsku)</label>
+          <div class="fila-copiar"><textarea lang="en" id="sub-note" readonly rows="5">The subscriptions in the &quot;Wsparcie&quot; group support the app&#x27;s upkeep (updates, fixes and new texts). Subscribing removes the Home banner that invites the user to share the app on WhatsApp, Facebook or Instagram, which appears on some days of each week and cannot be dismissed. All other content is free for everyone. They are under Ustawienia &gt; Wesprzyj rozwój aplikacji (Settings &gt; Support the app). No account is needed.</textarea><button type="button" class="copiar" data-para="sub-note">Kopiuj</button></div>
+        </div>
+
+        <h2 id="przed">Przed wysłaniem aplikacji</h2>
+        <div class="aviso">
+          <ul>
+            <li><strong>Nazwa.</strong> Aplikacja nazywa się „Pismo Święte”, a jej tekstem jest Biblia Wujka. Na stronie w sklepie, w słowach kluczowych i na obrazkach nie używaj tytułów wydań objętych prawami autorskimi. Identyfikator <code>com.lopezotero.bibliajerozolimska</code> widać tylko w adresie strony w Google Play, ale po pierwszej publikacji nie da się go zmienić: jeśli ma być inny, zmień go wcześniej.</li>
+            <li><strong>Nazwa w App Store.</strong> Apple nie pozwala na dwie aplikacje o tej samej nazwie. Jeśli „Pismo Święte” jest zajęte, można użyć na przykład „Pismo Święte i Liturgia” (23 znaki); na telefonie zostaje „Pismo Święte”.</li>
+            <li><strong>Dane przedsiębiorcy.</strong> Oba sklepy proszą o status handlowca zgodnie z unijnym aktem o usługach cyfrowych.</li>
+            <li><strong>Google Play wymaga podpisanego pliku .aab</strong> z własnym kluczem przesyłania (nie testowego APK). Przechowuj go starannie.</li>
+            <li>Nowe konta osobiste Google Play muszą najpierw przejść <strong>test zamknięty z 12 osobami przez 14 dni</strong>.</li>
+            <li>Dla iOS potrzebne jest konto Apple Developer i kompilacja przez EAS Build lub na Macu.</li>
+            <li>Aplikacja potrzebuje własnego projektu EAS i własnych stron w sklepach.</li>
+            <li>Po publikacji zastąp w <code>index.html</code> oba przyciski „Już wkrótce” linkami do sklepów.</li>
+          </ul>
+        </div>
+      </div>
+    </main>
+    <div id="copiado" role="status" aria-live="polite"></div>
+    <footer class="pie"><div class="contenedor"><p>Pismo Święte · Aplikacja López Otero</p></div></footer>
+    <script>
+      const aviso = document.getElementById('copiado');
+      let t;
+      document.querySelectorAll('.copiar').forEach((b) => {
+        const campo = document.getElementById(b.dataset.para);
+        const etiqueta = document.querySelector('label[for="' + b.dataset.para + '"]').textContent;
+        b.setAttribute('aria-label', 'Kopiuj: ' + etiqueta);
+        b.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(campo.value);
+          } catch (e) {
+            campo.select();
+            document.execCommand('copy');
+          }
+          aviso.textContent = 'Skopiowano: ' + etiqueta;
+          aviso.classList.add('visible');
+          clearTimeout(t);
+          t = setTimeout(() => aviso.classList.remove('visible'), 1800);
+        });
+      });
+    </script>
+  </body>
+</html>

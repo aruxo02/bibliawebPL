@@ -1,3 +1,239 @@
 <!doctype html>
-<html lang="pl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pismo Święte</title></head>
-<body><main><h1>Pismo Święte</h1><p>Wkrótce.</p></main></body></html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pismo Święte — aplikacja</title>
+    <meta name="description" content="Biblia Wujka z miejscami paralelnymi, Liturgia Godzin i czytania na każdy dzień. Bez reklam, bez rejestracji i także bez internetu." />
+    <meta name="theme-color" content="#FBF8ED" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0F1520" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" href="img/icono-192.png" sizes="192x192" type="image/png" />
+    <link rel="icon" href="img/icono-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="img/icono-180.png" />
+    <link rel="canonical" href="https://aruxo02.github.io/bibliawebPL/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:title" content="Pismo Święte — aplikacja" />
+    <meta property="og:description" content="Biblia z miejscami paralelnymi, Liturgia Godzin i czytania na każdy dzień." />
+    <meta property="og:url" content="https://aruxo02.github.io/bibliawebPL/" />
+    <meta property="og:image" content="https://aruxo02.github.io/bibliawebPL/img/grafico.png" />
+    <link rel="stylesheet" href="css/estilo.css" />
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Przejdź do treści</a>
+    <header class="cabecera">
+      <div class="contenedor">
+        <a class="marca" href="./">
+          <img src="img/icono-192.png" alt="" width="36" height="36" />
+          Pismo Święte
+        </a>
+        <nav class="menu" aria-label="Menu główne">
+          <a href="./" aria-current="page">Start</a>
+          <a href="pomoc.html">Pomoc</a>
+          <a href="privacy.html">Prywatność</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="contenido">
+      <section class="portada" aria-labelledby="titulo">
+        <div class="contenedor">
+          <div>
+            <img class="icono" src="img/icono-192.png" alt="" width="88" height="88" />
+            <h1 id="titulo">Pismo Święte</h1>
+            <p class="entradilla">
+              Biblia z miejscami paralelnymi, Liturgia Godzin i czytania na każdy dzień. Do czytania, modlitwy i przygotowania Słowa. Po polsku, z polskim kalendarzem liturgicznym.
+            </p>
+            <ul class="sellos" aria-label="Cechy">
+              <li>Darmowa i bez reklam</li>
+              <li>Bez rejestracji</li>
+              <li>Działa także offline</li>
+              <li>Dla TalkBack i VoiceOver</li>
+            </ul>
+            <div class="tiendas">
+              <!-- Po opublikowaniu aplikacji zastąp każdy <span> linkiem:
+                   <a class="boton" href="https://play.google.com/store/apps/details?id=com.lopezotero.bibliajerozolimska">
+                   a dla App Store: https://apps.apple.com/app/id(Apple ID aplikacji, gdy będzie znany) -->
+              <span class="boton pronto">
+                <span>Google Play<small>Już wkrótce</small></span>
+              </span>
+              <span class="boton pronto">
+                <span>App Store<small>Już wkrótce</small></span>
+              </span>
+            </div>
+          </div>
+          <img
+            class="movil"
+            src="img/capturas/01-inicio.webp"
+            width="430"
+            height="932"
+            alt="Ekran startowy aplikacji: data, obchód dnia, werset dnia i szybki dostęp."
+          />
+        </div>
+      </section>
+
+      <section class="seccion alterna" aria-labelledby="inhalt">
+        <div class="contenedor">
+          <h2 id="inhalt">Wszystko, co znajdziesz</h2>
+          <p class="texto">
+            Jedna aplikacja do Pisma Świętego, modlitwy Kościoła i codziennej drogi wiary. Stworzona z myślą o Drodze Neokatechumenalnej i dla każdego, kto chce czytać, modlić się i studiować Słowo.
+          </p>
+          <div class="rejilla">
+            <article class="tarjeta">
+              <h3><span aria-hidden="true">📖</span> Biblia</h3>
+              <ul>
+                <li>73 księgi w przekładzie ks. Jakuba Wujka (wydanie z 1923 roku; księgi deuterokanoniczne z wydania z 1911 roku), z miejscami paralelnymi.</li>
+                <li>Tekst ciągły albo jeden werset w wierszu, czcionką i w rozmiarze, które ci odpowiadają.</li>
+                <li>Kolorowe zaznaczenia, twoje notatki i twoje miejsca paralelne.</li>
+                <li>Wyszukiwanie w całym tekście, także bez polskich znaków.</li>
+                <li>Wstępy do ksiąg, mapy, chronologia, dynastie, kalendarz i miary.</li>
+                <li>Porównywanie Ewangelii na podzielonym ekranie.</li>
+                <li>Postacie biblijne, Ojcowie Kościoła (Catena aurea), słownik biblijny i spis treści Katechizmu.</li>
+              </ul>
+            </article>
+            <article class="tarjeta">
+              <h3><span aria-hidden="true">☀︎</span> Liturgia</h3>
+              <ul>
+                <li>Liturgia Godzin z psalmami, pieśniami i czytaniami z Biblii aplikacji oraz linkiem do tekstu urzędowego na brewiarz.pl.</li>
+                <li>Czytania mszalne na każdy dzień i lekcjonarz, w tekście Biblii aplikacji.</li>
+                <li>Godzina Czytań, Jutrznia i Ewangelia w jednej modlitwie.</li>
+                <li>Kalendarz i rok liturgiczny, kalendarz świętych z ponad 5000 świętych i błogosławionych oraz święci patroni.</li>
+                <li>Kiedy to czytamy na Mszy? Wpisz odnośnik i sprawdź.</li>
+              </ul>
+            </article>
+            <article class="tarjeta">
+              <h3><span aria-hidden="true">✦</span> Droga Neokatechumenalna</h3>
+              <ul>
+                <li>Przygotuj temat: liturgia Słowa z podziałem czytań.</li>
+                <li>Przypomnienie w przeddzień celebracji.</li>
+                <li>Skrutacja Słowa z zapisem całej ścieżki.</li>
+                <li>Śpiewnik „Zmartwychwstał Pan” z akordami (pieśni dostępne po polsku) i „Przygotuj Eucharystię”.</li>
+                <li>Odpowiedzialny: lista wspólnoty i grupy.</li>
+                <li>Dziennik duchowy z tym, co cię poruszyło.</li>
+              </ul>
+            </article>
+            <article class="tarjeta">
+              <h3><span aria-hidden="true">✝︎</span> Modlitwa</h3>
+              <ul>
+                <li>Różaniec święty krok po kroku, z tajemnicami dnia.</li>
+                <li>Modlitwy, Droga Krzyżowa, nowenny, Anioł Pański i rachunek sumienia.</li>
+                <li>Twoi zmarli, z przypomnieniem w rocznicę.</li>
+                <li>Pamiętaj o imieninach: przypomnienie w dniu imienin bliskich.</li>
+                <li>Lectio divina i komentarz do Ewangelii dnia, ze słowami papieża z modlitwy Anioł Pański.</li>
+                <li>Świadectwa: jak Bóg działał w życiu innych, opowiedziane bez imion i sprawdzane przed publikacją.</li>
+                <li>Sugestie: prześlij twórcy aplikacji pomysł albo zgłoś błąd.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="seccion" aria-labelledby="bilder">
+        <div class="contenedor">
+          <h2 id="bilder">Zobacz, jak wygląda</h2>
+          <ul class="galeria" tabindex="0" aria-label="Ekrany aplikacji; przesuń w bok, aby zobaczyć więcej">
+            <li>
+              <figure>
+                <img src="img/capturas/02-biblia.webp" width="430" height="932" loading="lazy" alt="Czytnik Biblii na początku Ewangelii według św. Jana, ze znakami miejsc paralelnych przy numerach wersetów." />
+                <figcaption>Czytnik Biblii</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/03-versiculo.webp" width="430" height="932" loading="lazy" alt="Karta wersetu J 1,14 z kolorami zaznaczania, czynnościami i miejscami paralelnymi." />
+                <figcaption>Miejsca paralelne każdego wersetu</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/04-laudes.webp" width="430" height="932" loading="lazy" alt="Niedzielna Jutrznia z linkiem do brewiarz.pl i wezwaniem." />
+                <figcaption>Liturgia Godzin</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/05-lecturas.webp" width="430" height="932" loading="lazy" alt="Czytania mszalne dnia z pierwszym czytaniem z Pierwszej Księgi Samuela." />
+                <figcaption>Czytania dnia</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/06-rosario.webp" width="430" height="932" loading="lazy" alt="Różaniec krok po kroku: paciorki i pierwsza tajemnica chwalebna." />
+                <figcaption>Różaniec święty</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/07-comparar.webp" width="430" height="932" loading="lazy" alt="Powołanie pierwszych uczniów: u góry według Mateusza, na dole według Marka." />
+                <figcaption>Porównaj Ewangelie</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/08-mapa.webp" width="430" height="932" loading="lazy" alt="Mapa Palestyny w czasach Jezusa z Galileą, Samarią i Judeą." />
+                <figcaption>Mapy</figcaption>
+              </figure>
+            </li>
+            <li>
+              <figure>
+                <img src="img/capturas/09-utilidades.webp" width="430" height="932" loading="lazy" alt="Ekran „Narzędzia” z funkcjami aplikacji." />
+                <figcaption>Wszystkie funkcje</figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="seccion alterna" aria-labelledby="deins">
+        <div class="contenedor destacado">
+          <div>
+            <h2 id="deins">Twoje i tylko twoje</h2>
+            <p>
+              Aplikacja nie ma reklam, nie wymaga konta ani rejestracji i nie używa narzędzi analitycznych ani śledzących. Twoje zaznaczenia, notatki, dziennik i przypomnienia zostają w twoim telefonie. Na serwer trafia, bez twojego imienia, tylko to, co publikujesz, zaznaczasz lub zgłaszasz w „Świadectwach” albo wysyłasz w „Sugestiach”.
+            </p>
+            <p>
+              Biblia, liturgia i modlitwy są już w aplikacji i działają bez połączenia. Internet jest potrzebny do wiadomości, „Świadectw” i „Sugestii”, linków (na przykład do brewiarz.pl), tekstu Katechizmu w serwisie Opoka i wszystkiego, co zależy od sklepów z aplikacjami.
+            </p>
+            <p>
+              Jeśli aplikacja ci pomaga, możesz wesprzeć jej rozwój dobrowolną subskrypcją za 1, 2 lub 3 € miesięcznie (lub równowartość w złotych). Z subskrypcją znika tylko zachęta do udostępnienia aplikacji: wszystko inne jest takie samo dla wszystkich.
+            </p>
+            <p><a href="privacy.html">Przeczytaj politykę prywatności</a></p>
+          </div>
+          <div>
+            <h2>Dla wszystkich</h2>
+            <p>
+              Aplikacja jest przygotowana dla TalkBack i VoiceOver: Biblię czyta się werset po wersecie, a każdy werset ma swoje czynności: zaznacz, zobacz miejsca paralelne, odsłuchaj.
+            </p>
+            <p>
+              Osiem stylów, w tym tryb ciemny, wysoki kontrast i tryb minimalistyczny; duża czcionka, czytanie na głos i możliwość wyłączenia animacji.
+            </p>
+            <p><a href="pomoc.html">Pomoc i częste pytania</a></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="seccion" aria-labelledby="texte">
+        <div class="contenedor texto">
+          <h2 id="texte">Teksty</h2>
+            <p>
+              Biblia do czytania i studiowania to <strong>Biblia Wujka</strong>, klasyczny katolicki przekład <strong>ks. Jakuba Wujka</strong> w wydaniu z 1923 roku, w domenie publicznej. Księgi deuterokanoniczne oraz greckie części Ksiąg Estery i Daniela pochodzą z wydania A. A. Paryskiego (Toledo, 1911); kilkadziesiąt wersetów istniejących tylko w tekście greckim przełożono na potrzeby aplikacji. Cytaty używają skrótów przyjętych w Polsce (Rdz, Wj … Mt, J, Rz, Ap).
+            </p>
+            <p>
+              W Liturgii Godzin i w czytaniach mszalnych psalmy, pieśni i czytania pochodzą z tej Biblii. Teksty urzędowe są w serwisie brewiarz.pl, do którego aplikacja odsyła; nie są one częścią aplikacji. Tekst Katechizmu czyta się w serwisie Opoka, a śpiewnik to „Zmartwychwstał Pan” Drogi Neokatechumenalnej. Wszystkie informacje o źródłach są w aplikacji w Ustawienia › Źródła.
+            </p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie">
+      <div class="contenedor">
+        <p>Pismo Święte · Aplikacja López Otero</p>
+        <nav aria-label="Stopka">
+          <a href="pomoc.html">Pomoc</a>
+          <a href="privacy.html">Prywatność</a>
+          <a href="mailto:moilopote@gmail.com">moilopote@gmail.com</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
