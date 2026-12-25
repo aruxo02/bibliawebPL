@@ -54,4 +54,4 @@ El texto es la Biblia de Wujek (1923; deuterocanónicos de la edición de 1911),
 - Cuando la app esté publicada, cambiar en `index.html` los dos botones «Już wkrótce» por los enlaces (hay un comentario encima).
 - **Revisión:** que un hablante nativo lea la web y la ficha.
 
-Identificador de la app: `com.lopezotero.bibliajerozolimska`. Contacto: el que sale en el pie de la web.
+Identificador de la app: `com.lopezotero.pismoswiete`. Contacto: el que sale en el pie de la web.
