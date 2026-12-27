@@ -49,7 +49,6 @@ El texto es la Biblia de Wujek (1923; deuterocanónicos de la edición de 1911),
 
 ## Pendiente
 
-- Vídeo del servicio en primer plano (campana del silencio) para Google Play, grabado con la app en polaco.
 - Suscripciones `wsparcie_miesieczne_1`, `wsparcie_miesieczne_2` y `wsparcie_miesieczne_3` en las dos tiendas.
 - Cuando la app esté publicada, cambiar en `index.html` los dos botones «Już wkrótce» por los enlaces (hay un comentario encima).
 - **Revisión:** que un hablante nativo lea la web y la ficha.
